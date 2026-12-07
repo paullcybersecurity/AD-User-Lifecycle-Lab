@@ -95,33 +95,23 @@ Departments are separated into OUs so Group Policy can be targeted per departmen
 
 ## 7. Evidence
 
-Screenshots are in the `images/` folder.
+Screenshots are in the [images folder](images/).
 
- ![New Staff login and password change](images01-newstaff.png) 
- 
- ![Staff offboarding](images02-staff-offboarding.png) 
- 
- ![DC promotion summary](images03-promotion-summary.png) 
- 
- ![ADUC showing DC01 in Domain Controllers](images04-aduc-dc01.png) 
- 
- ![OU structure and groups](images05-ou-tree.png) 
- 
- ![Group Policy Management with both GPOs linked](images06-gpmc-linked.png) 
- 
- ![CLIENT01 joined to the domain](images07-domain-join.png) 
- 
-![Onboarding: new user and group membership](images08-kpc-created.png)
-
- ![Before role change: gpresult with Sales-Policy](images09-gpresult-sales.png)
- 
- ![After role change: gpresult with IT-Policy](images10-gpresult-it.png) 
- 
- ![Offboarding: disabled account in Disabled Users](images11-kpc-disabled.png) 
- 
-![Disabled account sign-in rejected](images12-login-rejected.png) 
-
- ![Control panel failed to open on new staff pc](images13-cpanel.png) 
+| Stage | Screenshot |
+|---|---|
+| New Staff login and password change | ![New Staff login and password change](images/images01-newstaff.png) |
+| Staff offboarding | ![Staff offboarding](images/images02-staff-offboarding.png) |
+| DC promotion summary | ![DC promotion summary](images/images03-promotion-summary.png) |
+| ADUC showing DC01 in Domain Controllers | ![ADUC showing DC01 in Domain Controllers](images/images04-aduc-dc01.png) |
+| OU structure and groups | ![OU structure and groups](images/images05-ou-tree.png) |
+| Group Policy Management with both GPOs linked | ![Group Policy Management with both GPOs linked](images/images06-gpmc-linked.png) |
+| CLIENT01 joined to the domain | ![CLIENT01 joined to the domain](images/images07-domain-join.png) |
+| Onboarding: new user and group membership | ![Onboarding: new user and group membership](images/images08-kpc-created.png) |
+| Before role change: `gpresult /r` with `Sales-Policy` | ![Before role change: gpresult with Sales-Policy](images/images09-gpresult-sales.png) |
+| After role change: `gpresult /r` with `IT-Policy` | ![After role change: gpresult with IT-Policy](images/images10-gpresult-it.png) |
+| Offboarding: disabled account in Disabled Users | ![Offboarding: disabled account in Disabled Users](images/images11-kpc-disabled.png) |
+| Disabled account sign-in rejected | ![Disabled account sign-in rejected](images/images12-login-rejected.png) |
+| Control Panel blocked on the new staff PC | ![Control Panel blocked on the new staff PC](images/mages13-cpanel.png) |
  
 
 ## 8. Troubleshooting log
