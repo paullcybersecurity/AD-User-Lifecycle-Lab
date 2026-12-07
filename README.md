@@ -99,20 +99,19 @@ Screenshots are in the `images/` folder.
 
 | Stage | Screenshot |
 |---|---|
-| New Staff login and password change | `images/01-newstaff.png` |
-| Staff offboarding  | `images/02-staff-offboarding.png` |
-| DC promotion summary | `images/03-promotion-summary.png` |
-| ADUC showing DC01 in Domain Controllers | `images/04-aduc-dc01.png` |
-| OU structure and groups | `images/05-ou-tree.png` |
-| Group Policy Management with both GPOs linked | `images/06-gpmc-linked.png` |
-| CLIENT01 joined to the domain | `images/07-domain-join.png` |
-| Onboarding: new user and group membership | `images/08-kpc-created.png` |
-| Before role change: `gpresult /r` with `Sales-Policy` | `images/09-gpresult-sales.png` |
-| After role change: `gpresult /r` with `IT-Policy` | `images/10-gpresult-it.png` |
-| Offboarding: disabled account in Disabled Users | `images/11-kpc-disabled.png` |
-| Disabled account sign-in rejected | `images/12-login-rejected.png` |
-| Control panel failed to open on new staff pc | `images/13-cpanel.png` |
-
+| New Staff login and password change | ![New Staff login and password change](images01-newstaff.png) |
+| Staff offboarding | ![Staff offboarding](images/02-staff-offboarding.png) |
+| DC promotion summary | ![DC promotion summary](images/03-promotion-summary.png) |
+| ADUC showing DC01 in Domain Controllers | ![ADUC showing DC01 in Domain Controllers](images/04-aduc-dc01.png) |
+| OU structure and groups | ![OU structure and groups](images/05-ou-tree.png) |
+| Group Policy Management with both GPOs linked | ![Group Policy Management with both GPOs linked](images/06-gpmc-linked.png) |
+| CLIENT01 joined to the domain | ![CLIENT01 joined to the domain](images/07-domain-join.png) |
+| Onboarding: new user and group membership | ![Onboarding: new user and group membership](images/08-kpc-created.png) |
+| Before role change: `gpresult /r` with `Sales-Policy` | ![Before role change: gpresult with Sales-Policy](images/09-gpresult-sales.png) |
+| After role change: `gpresult /r` with `IT-Policy` | ![After role change: gpresult with IT-Policy](images/10-gpresult-it.png) |
+| Offboarding: disabled account in Disabled Users | ![Offboarding: disabled account in Disabled Users](images/11-kpc-disabled.png) |
+| Disabled account sign-in rejected | ![Disabled account sign-in rejected](images/12-login-rejected.png) |
+| Control panel failed to open on new staff pc | ![Control panel failed to open on new staff pc](images/13-cpanel.png) |
 
 ## 8. Troubleshooting log
 
